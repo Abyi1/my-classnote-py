@@ -1,0 +1,58 @@
+﻿# IDE 和编辑器
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+bin/
+out/
+target/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编译文件
+*.class
+*.jar
+*.war
+*.ear
+
+# 日志和临时文件
+*.log
+*.tmp
+*.temp
+*.cache
+
+# 大文件（不上传到 GitHub）
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.mp4
+*.avi
+*.mov
+*.zip
+*.rar
+*.7z
+
+# 数据库文件
+*.db
+*.sqlite
+*.mdb
+
+# 虚拟环境
+venv/
+.env/
+env/
